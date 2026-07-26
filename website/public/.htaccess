@@ -1,0 +1,15 @@
+# MyDuet SPA routing — serve index.html for all paths (/, /privacy, /security)
+RewriteEngine On
+RewriteBase /
+RewriteRule ^index\.html$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /index.html [L]
+
+# Sensible caching: hashed assets forever, HTML always fresh
+<FilesMatch "\.(js|css|png|svg|woff2?)$">
+  Header set Cache-Control "public, max-age=31536000, immutable"
+</FilesMatch>
+<FilesMatch "\.html$">
+  Header set Cache-Control "no-cache"
+</FilesMatch>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>MyDuet</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>NSHealthShareUsageDescription</key>
+	<string>Duet reads your step count to track your daily goal and award points.</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>Duet does not write health data. This string is required by the App Store when the HealthKit entitlement is present.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>MyDuet uses your camera to scan your partner's pairing QR code.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>MyDuet uses your microphone to record voice notes for your partner.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Duet uses on-device speech recognition to transcribe your journal entries.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>MyDuet accesses your photo library so you can share photos with your partner.</string>
+	<key>CKSharingSupported</key>
+	<true/>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>com.anishvarghese.Duet.pairing.sweep</string>
+		<string>com.anishvarghese.Duet.rules.sweep</string>
+		<string>com.anishvarghese.Duet.chore.scheduler</string>
+		<string>com.anishvarghese.Duet.chore.cleanup</string>
+		<string>com.anishvarghese.Duet.expenseSweeper</string>
+		<string>com.anishvarghese.Duet.calendarSweep</string>
+	</array>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Duet exports your shared events to the iOS Calendar app so they appear in Siri, widgets, and other apps.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>MyDuet shows your partner your location on a map so you can always find each other. Your location goes directly through your iCloud and is only visible to your partner.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>MyDuet shares your location with your partner in the background so they can find you even when the app is closed. Your location goes directly through your iCloud and is only visible to your partner.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+		<string>fetch</string>
+		<string>processing</string>
+		<string>location</string>
+	</array>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>surface.base</string>
+		<key>UIImageName</key>
+		<string>LogoMark</string>
+		<key>UIImageRespectsSafeAreaInsets</key>
+		<true/>
+	</dict>
+</dict>
+</plist>

@@ -1,0 +1,61 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# Xcode — build output
+build/
+DerivedData/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+Package.pins
+Package.resolved
+
+# CocoaPods (not used, but ignore if ever introduced)
+Pods/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Secrets & signing
+*.p12
+*.mobileprovision
+*.cer
+.env
+.env.local
+*.pem
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*~
+
+# Logs & misc
+*.log
+playground.xcworkspace
+*.playground/
+
+# Local agent scratch
+.claude/
+.superpowers/
+
+# Local dogfood screenshots
+Screenshot/

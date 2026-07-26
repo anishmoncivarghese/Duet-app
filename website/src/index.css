@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Figtree:ital,wght@0,300..700;1,300..700&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-display: 'Fraunces', 'Georgia', serif;
+  --font-sans: 'Figtree', 'Avenir Next', sans-serif;
+
+  --color-paper: #f7f2ec;
+  --color-paper-deep: #f1e9e0;
+  --color-ink: #221c19;
+  --color-ink-soft: #5c534d;
+  --color-ink-faint: #978c84;
+  --color-rose: #e85d6f;
+  --color-rose-deep: #d34659;
+  --color-blush: #fadfd8;
+  --color-sage: #7da98c;
+  --color-sky: #6f9bd1;
+  --color-gold: #d9a440;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-paper text-ink font-sans antialiased;
+  position: relative;
+}
+
+/* Paper grain over everything — the "stationery" feel */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 100;
+  opacity: 0.5;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.04 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+::selection {
+  background: var(--color-rose);
+  color: var(--color-paper);
+}
+
+/* The hero's intertwining rings */
+@keyframes ring-drift-left {
+  0%, 100% { transform: translateX(0) rotate(-8deg); }
+  50% { transform: translateX(14%) rotate(4deg); }
+}
+@keyframes ring-drift-right {
+  0%, 100% { transform: translateX(0) rotate(8deg); }
+  50% { transform: translateX(-14%) rotate(-4deg); }
+}
+.ring-left { animation: ring-drift-left 9s ease-in-out infinite; }
+.ring-right { animation: ring-drift-right 9s ease-in-out infinite; }
+
+@keyframes float-soft {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+.float-soft { animation: float-soft 7s ease-in-out infinite; }
